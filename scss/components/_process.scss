@@ -1,0 +1,131 @@
+
+.process {
+  padding: $spacing-3xl 0;
+  background-color: $color-background;
+
+  @include responsive(mobile) {
+    padding: $spacing-2xl 0;
+  }
+
+  &__container {
+    @include container;
+  }
+
+  &__header {
+    text-align: center;
+    margin-bottom: $spacing-3xl;
+
+    @include responsive(mobile) {
+      margin-bottom: $spacing-xl;
+    }
+  }
+
+  &__title {
+    margin-bottom: $spacing-md;
+  }
+
+  &__subtitle {
+    font-size: $font-size-medium;
+    color: lighten($color-accent, 20%);
+    max-width: 600px;
+    margin: 0 auto;
+
+    @include responsive(mobile) {
+      font-size: $font-size-base;
+    }
+  }
+
+  &__steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: $spacing-2xl;
+    position: relative;
+
+    @include responsive(tablet) {
+      gap: $spacing-xl;
+    }
+
+    @include responsive(mobile) {
+      grid-template-columns: 1fr;
+      gap: $spacing-lg;
+    }
+
+    // Line connecting steps (desktop only)
+    &::before {
+      content: '';
+      position: absolute;
+      top: 40px;
+      left: 15%;
+      right: 15%;
+      height: 2px;
+      background: linear-gradient(
+        to right,
+        rgba($color-turquoise, 0.3),
+        rgba($color-orange, 0.3),
+        rgba(#10b981, 0.3)
+      );
+      z-index: 0;
+
+      @include responsive(mobile) {
+        display: none;
+      }
+    }
+  }
+}
+
+.process-step {
+  text-align: center;
+  position: relative;
+  z-index: 1;
+
+  &__number {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto $spacing-lg;
+    border-radius: $border-radius-full;
+    background: $color-turquoise;
+    @include flex-center;
+    position: relative;
+    box-shadow: $shadow-md;
+
+    @include responsive(mobile) {
+      width: 64px;
+      height: 64px;
+    }
+
+    &--orange {
+      background: $color-orange;
+    }
+
+    &--green {
+      background: #10b981;
+    }
+  }
+
+  &__digit {
+    font-size: $font-size-2xl;
+    font-weight: $font-weight-bold;
+    color: $color-white;
+
+    @include responsive(mobile) {
+      font-size: $font-size-xl;
+    }
+  }
+
+  &__title {
+    font-size: $font-size-xl;
+    font-weight: $font-weight-bold;
+    color: $color-accent;
+    margin-bottom: $spacing-sm;
+
+    @include responsive(mobile) {
+      font-size: $font-size-large;
+    }
+  }
+
+  &__description {
+    font-size: $font-size-base;
+    line-height: $line-height-relaxed;
+    color: lighten($color-accent, 20%);
+  }
+}

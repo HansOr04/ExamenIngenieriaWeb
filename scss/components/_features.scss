@@ -1,0 +1,54 @@
+
+.features {
+  padding: $spacing-2xl 0;
+  background-color: $color-white;
+
+  @include responsive(mobile) {
+    padding: $spacing-xl 0;
+  }
+
+  &__container {
+    @include container;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: $spacing-xl;
+
+    @include responsive(tablet) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include responsive(mobile) {
+      grid-template-columns: 1fr;
+      gap: $spacing-md;
+    }
+  }
+}
+
+.feature-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: $spacing-sm;
+
+  &__icon {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+
+    @include responsive(mobile) {
+      width: 40px;
+      height: 40px;
+    }
+  }
+
+  &__title {
+    font-size: $font-size-base;
+    font-weight: $font-weight-medium;
+    color: $color-accent;
+
+    @include responsive(mobile) {
+      font-size: $font-size-small;
+    }
+  }
+}

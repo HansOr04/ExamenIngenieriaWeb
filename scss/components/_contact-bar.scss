@@ -1,0 +1,55 @@
+
+.contact-bar {
+  padding: $spacing-lg 0;
+  background: linear-gradient(90deg, rgba($color-turquoise, 0.9), rgba($color-primary, 0.9));
+
+  @include responsive(mobile) {
+    padding: $spacing-md 0;
+  }
+
+  &__container {
+    @include container;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: $spacing-3xl;
+    flex-wrap: wrap;
+
+    @include responsive(mobile) {
+      gap: $spacing-lg;
+    }
+  }
+
+  &__item {
+    display: flex;
+    align-items: center;
+    gap: $spacing-sm;
+    color: $color-white;
+  }
+
+  &__icon {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+  }
+
+  &__content {
+    display: flex;
+    align-items: center;
+    gap: $spacing-xs;
+  }
+
+  &__label {
+    font-size: $font-size-base;
+    font-weight: $font-weight-regular;
+  }
+
+  &__value {
+    font-size: $font-size-medium;
+    font-weight: $font-weight-bold;
+
+    @include responsive(mobile) {
+      font-size: $font-size-base;
+    }
+  }
+}

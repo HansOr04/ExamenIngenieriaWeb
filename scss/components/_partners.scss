@@ -1,0 +1,47 @@
+.partners {
+  padding: $spacing-xl 0;
+  background-color: $color-white;
+  border-bottom: 1px solid rgba($color-accent, 0.1);
+
+  @include responsive(mobile) {
+    padding: $spacing-lg 0;
+  }
+
+  &__container {
+    @include container;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: $spacing-lg;
+
+    @include responsive(mobile) {
+      gap: $spacing-md;
+      justify-content: center;
+    }
+  }
+
+  &__logo {
+    flex-shrink: 0;
+    opacity: 0.6;
+    transition: opacity $transition-base;
+
+    &:hover {
+      opacity: 1;
+    }
+
+    @include responsive(mobile) {
+      width: calc(50% - #{$spacing-md});
+    }
+  }
+
+  &__img {
+    height: 30px;
+    width: auto;
+    object-fit: contain;
+
+    @include responsive(mobile) {
+      height: 24px;
+    }
+  }
+}

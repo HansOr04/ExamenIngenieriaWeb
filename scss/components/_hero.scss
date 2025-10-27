@@ -1,0 +1,200 @@
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(135deg, rgba($color-turquoise, 0.95) 0%, rgba($color-primary, 0.95) 100%),
+              url('https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-10-26/UbzvqbESsH.png') center/cover no-repeat;
+  padding: calc($spacing-3xl + 60px) 0 $spacing-3xl;
+  overflow: hidden;
+
+  @include responsive(mobile) {
+    min-height: auto;
+    padding: calc($spacing-2xl + 60px) 0 $spacing-xl;
+  }
+
+  &__container {
+    @include container;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: $spacing-3xl;
+    align-items: center;
+    position: relative;
+
+    @include responsive(mobile) {
+      grid-template-columns: 1fr;
+      gap: $spacing-xl;
+    }
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-xl;
+    z-index: 2;
+
+    @include responsive(mobile) {
+      gap: $spacing-lg;
+    }
+  }
+
+  &__title {
+    font-size: $font-size-4xl;
+    font-weight: $font-weight-bold;
+    line-height: $line-height-tight;
+    color: $color-white;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+    @include responsive(tablet) {
+      font-size: $font-size-3xl;
+    }
+
+    @include responsive(mobile) {
+      font-size: $font-size-2xl;
+    }
+  }
+
+  &__description {
+    font-size: $font-size-xl;
+    font-weight: $font-weight-medium;
+    line-height: $line-height-relaxed;
+    color: $color-white;
+    max-width: 90%;
+
+    @include responsive(mobile) {
+      font-size: $font-size-medium;
+      max-width: 100%;
+    }
+  }
+
+  &__button {
+    align-self: flex-start;
+  }
+
+  &__images {
+    position: relative;
+    height: 470px;
+    z-index: 1;
+
+    @include responsive(mobile) {
+      height: 350px;
+      order: -1;
+    }
+  }
+
+  &__image-stack {
+    position: relative;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__img {
+    position: absolute;
+    width: 300px;
+    height: 350px;
+    border-radius: 12px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+    object-fit: cover;
+    transition: transform $transition-slow;
+    border: 4px solid rgba($color-white, 0.8);
+
+    @include responsive(mobile) {
+      width: 200px;
+      height: 240px;
+    }
+
+    &--1 {
+      top: 20px;
+      left: -40px;
+      transform: rotate(-12deg);
+      z-index: 1;
+
+      @include responsive(mobile) {
+        left: 0;
+        transform: rotate(-8deg);
+      }
+    }
+
+    &--2 {
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%) rotate(3deg);
+      z-index: 3;
+      width: 380px;
+      height: 420px;
+      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.4);
+
+      @include responsive(mobile) {
+        width: 240px;
+        height: 280px;
+      }
+    }
+
+    &--3 {
+      top: 20px;
+      right: -40px;
+      transform: rotate(12deg);
+      z-index: 2;
+
+      @include responsive(mobile) {
+        right: 0;
+        transform: rotate(8deg);
+      }
+    }
+  }
+
+  &__pagination {
+    position: absolute;
+    bottom: -$spacing-xl;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: $spacing-sm;
+    color: $color-white;
+    font-size: $font-size-medium;
+    font-weight: $font-weight-medium;
+
+    @include responsive(mobile) {
+      position: relative;
+      bottom: 0;
+      margin-top: $spacing-lg;
+    }
+  }
+
+  &__pagination-current {
+    color: $color-accent;
+  }
+
+  &__pagination-separator {
+    color: $color-white;
+  }
+
+  &__pagination-total {
+    color: $color-white;
+  }
+
+  &__pagination-bar {
+    width: 400px;
+    height: 4px;
+    background: rgba($color-white, 0.3);
+    border-radius: $border-radius-lg;
+    margin-left: $spacing-sm;
+    position: relative;
+    overflow: hidden;
+
+    @include responsive(mobile) {
+      width: 200px;
+    }
+  }
+
+  &__pagination-progress {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 33.33%;
+    height: 100%;
+    background: $color-accent;
+    border-radius: $border-radius-lg;
+  }
+}
