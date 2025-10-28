@@ -3,26 +3,26 @@
 // ============================================
 
 // Utils
-@import 'utils/variables';
-@import 'utils/mixins';
+@forward 'utils/variables';
+@forward 'utils/mixins';
 
 // Base
-@import 'base/reset';
+@use 'base/reset';
 
 // Layout
-@import 'layout/header';
-@import 'layout/footer';
+@use 'layout/header';
+@use 'layout/footer';
 
 // Components
-@import 'components/buttons';
-@import 'components/hero';
-@import 'components/partners';
-@import 'components/services';
-@import 'components/destinations';
-@import 'components/process';
-@import 'components/packages';
-@import 'components/contact-bar';
-@import 'components/features';
+@use 'components/buttons';
+@use 'components/hero';
+@use 'components/partners';
+@use 'components/services';
+@use 'components/destinations';
+@use 'components/process';
+@use 'components/packages';
+@use 'components/contact-bar';
+@use 'components/features';
 
 // Main Content
 .main-content {

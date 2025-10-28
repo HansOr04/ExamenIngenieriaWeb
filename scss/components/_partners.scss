@@ -1,3 +1,6 @@
+@use '../utils/variables' as *;
+@use '../utils/mixins' as *;
+
 .partners {
   padding: $spacing-xl 0;
   background-color: $color-white;

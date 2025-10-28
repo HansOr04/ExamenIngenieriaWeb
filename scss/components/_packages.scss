@@ -1,3 +1,5 @@
+@use '../utils/variables' as *;
+@use '../utils/mixins' as *;
 
 .packages {
   padding: $spacing-3xl 0;
@@ -222,8 +224,7 @@
 
   &__badge {
     position: absolute;
-    top: $spacing-md;
-    left: $spacing-md;
+    top: $spacing-2xl;
     background: $color-orange;
     color: $color-white;
     padding: $spacing-xs $spacing-sm;

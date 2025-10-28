@@ -1,8 +1,12 @@
+@use 'sass:color';
+@use '../utils/variables' as *;
+@use '../utils/mixins' as *;
 
 .footer {
-  background: linear-gradient(135deg, $color-primary 0%, $color-secondary 100%);
+  background: linear-gradient(135deg, rgba($color-turquoise, 0.45) 0%, rgba($color-primary, 0.45) 100%),
+              url('../../assets/images/fondo.png') center/cover no-repeat;
   padding: $spacing-3xl 0 $spacing-lg;
-  margin-top: $spacing-3xl;
+  margin-top: $spacing-xs;
   color: $color-white;
 
   @include responsive(mobile) {
@@ -159,7 +163,7 @@
     transition: all $transition-base;
 
     &:hover {
-      background: darken($color-secondary, 8%);
+      background: color.adjust($color-secondary, $lightness: -8%);
       transform: scale(1.05);
     }
 

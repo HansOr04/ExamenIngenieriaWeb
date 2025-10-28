@@ -1,3 +1,6 @@
+@use 'sass:color';
+@use '../utils/variables' as *;
+@use '../utils/mixins' as *;
 
 .process {
   padding: $spacing-3xl 0;
@@ -26,7 +29,7 @@
 
   &__subtitle {
     font-size: $font-size-medium;
-    color: lighten($color-accent, 20%);
+    color: color.adjust($color-accent, $lightness: 20%);
     max-width: 600px;
     margin: 0 auto;
 
@@ -126,6 +129,6 @@
   &__description {
     font-size: $font-size-base;
     line-height: $line-height-relaxed;
-    color: lighten($color-accent, 20%);
+    color: color.adjust($color-accent, $lightness: 20%);
   }
 }

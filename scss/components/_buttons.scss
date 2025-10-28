@@ -1,3 +1,7 @@
+@use 'sass:color';
+@use '../utils/variables' as *;
+@use '../utils/mixins' as *;
+
 .button {
   display: inline-flex;
   align-items: center;
@@ -26,7 +30,7 @@
     color: $color-white;
 
     &:hover {
-      background-color: darken($color-primary, 8%);
+      background-color: color.adjust($color-primary, $lightness: -8%);
       transform: translateY(-2px);
       box-shadow: $shadow-md;
     }
@@ -42,7 +46,7 @@
     color: $color-white;
 
     &:hover {
-      background-color: darken($color-secondary, 8%);
+      background-color: color.adjust($color-secondary, $lightness: -8%);
       transform: translateY(-2px);
       box-shadow: $shadow-md;
     }
@@ -64,3 +68,4 @@
     }
   }
 }
+

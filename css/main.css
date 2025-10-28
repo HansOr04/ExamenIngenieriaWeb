@@ -186,9 +186,9 @@ button {
 }
 
 .footer {
-  background: linear-gradient(135deg, #05374f 0%, #0d3e55 100%);
+  background: linear-gradient(135deg, rgba(30, 184, 184, 0.45) 0%, rgba(5, 55, 79, 0.45) 100%), url("../../assets/images/fondo.png") center/cover no-repeat;
   padding: 6rem 0 2rem;
-  margin-top: 6rem;
+  margin-top: 0.5rem;
   color: #ffffff;
 }
 @media (max-width: 767px) {
@@ -428,7 +428,7 @@ button {
   min-height: 100vh;
   display: flex;
   align-items: center;
-  background: linear-gradient(135deg, rgba(30, 184, 184, 0.95) 0%, rgba(5, 55, 79, 0.95) 100%), url("https://codia-f2c.s3.us-west-1.amazonaws.com/image/2025-10-26/UbzvqbESsH.png") center/cover no-repeat;
+  background: linear-gradient(135deg, rgba(30, 184, 184, 0.45) 0%, rgba(5, 55, 79, 0.45) 100%), url("../../assets/images/fondo.png") center/cover no-repeat;
   padding: calc(6rem + 60px) 0 6rem;
   overflow: hidden;
 }
@@ -1290,8 +1290,7 @@ button {
 }
 .package-card__badge {
   position: absolute;
-  top: 1.5rem;
-  left: 1.5rem;
+  top: 4rem;
   background: #f59e0b;
   color: #ffffff;
   padding: 0.5rem 1rem;
@@ -1472,3 +1471,5 @@ button {
   width: 100%;
   overflow-x: hidden;
 }
+
+/*# sourceMappingURL=main.css.map */
